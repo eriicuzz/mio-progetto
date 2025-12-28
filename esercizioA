@@ -1,0 +1,23 @@
+let larghezza = prompt("Inserisci la larghezza della scatola:");
+let altezza = prompt("Inserisci l'altezza della scatola:");
+let lunghezza = prompt("Inserisci la lunghezza della scatola:");
+
+// Conversione degli input in numeri
+larghezza = parseFloat(larghezza);
+altezza = parseFloat(altezza);
+lunghezza = parseFloat(lunghezza);
+
+// Controllo se i valori inseriti sono numeri validi
+if (isNaN(larghezza) || isNaN(altezza) || isNaN(lunghezza)) {
+    console.log("Errore: per favore inserisci solo valori numerici.");
+} else {
+    // Calcolo del volume
+    let volume = larghezza * altezza * lunghezza;
+
+    // Output del risultato
+    console.log("La larghezza è: " + larghezza);
+    console.log("L'altezza è: " + altezza);
+    console.log("La lunghezza è: " + lunghezza);
+    console.log("----------------------------");
+    console.log("Il volume della scatola è: " + volume);
+}
